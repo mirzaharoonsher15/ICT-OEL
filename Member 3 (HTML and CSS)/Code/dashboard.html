@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | Student Management System (SEECS)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation bar: the same on every page -->
+  <header class="topbar">
+    <a class="brand" href="dashboard.html">Student Management System (SEECS)</a>
+    <nav>
+      <a href="dashboard.html" class="active">Dashboard</a>
+      <a href="register.html">Register</a>
+      <a href="records.html">Records</a>
+      <a href="search.html">Search</a>
+      <a href="index.html">Log out</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Dashboard</h1>
+    <p class="subtitle">Overview of the student records.</p>
+
+    <!-- Summary cards -->
+    <section class="cards">
+      <div class="card">
+        <span class="number">42</span>
+        <span>Total students</span>
+      </div>
+      <div class="card">
+        <span class="number">15</span>
+        <span>Computer Science</span>
+      </div>
+      <div class="card">
+        <span class="number">16</span>
+        <span>Software Engineering</span>
+      </div>
+      <div class="card">
+        <span class="number">1</span>
+        <span>Data Science</span>
+      </div>
+      <div class="card">
+        <span class="number">2</span>
+        <span>Artificial Intelligence</span>
+      </div>
+      <div class="card">
+        <span class="number">5</span>
+        <span>Computer Engineering</span>
+      </div>
+      <div class="card">
+        <span class="number">3</span>
+        <span>Electrical Engineering</span>
+      </div>
+    </section>
+
+    <!-- Shortcuts to the main tasks -->
+    <section class="actions">
+      <a class="button" href="register.html">Register a student</a>
+      <a class="button light" href="records.html">View all records</a>
+      <a class="button light" href="search.html">Search records</a>
+    </section>
+
+    <h2>Sections</h2>
+    <p class="subtitle">The number in brackets is the number of students in the section.</p>
+    <div class="table-box">
+      <table>
+        <thead>
+          <tr>
+            <th>Department</th>
+            <th>Sections</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Computer Science</td>
+            <td>A (2), B (3), C (3), D (4), E (3)</td>
+          </tr>
+          <tr>
+            <td>Software Engineering</td>
+            <td>A (4), B (12)</td>
+          </tr>
+          <tr>
+            <td>Data Science</td>
+            <td>A (1)</td>
+          </tr>
+          <tr>
+            <td>Artificial Intelligence</td>
+            <td>A (2)</td>
+          </tr>
+          <tr>
+            <td>Computer Engineering</td>
+            <td>A (5)</td>
+          </tr>
+          <tr>
+            <td>Electrical Engineering</td>
+            <td>A (0), B (1), C (0), D (2)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Latest records</h2>
+    <div class="table-box">
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Department</th>
+            <th>Section</th>
+            <th>Semester</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>142</td>
+            <td>Abdul Moeez</td>
+            <td>amoeez.bee26seecs@seecs.edu.pk</td>
+            <td>Electrical Engineering</td>
+            <td>B</td>
+            <td>1</td>
+          </tr>
+          <tr>
+            <td>141</td>
+            <td>Muhammad</td>
+            <td>muhammad.bee26seecs@seecs.edu.pk</td>
+            <td>Electrical Engineering</td>
+            <td>D</td>
+            <td>1</td>
+          </tr>
+          <tr>
+            <td>140</td>
+            <td>Faizan Dar</td>
+            <td>fdar.bee26seecs@seecs.edu.pk</td>
+            <td>Electrical Engineering</td>
+            <td>D</td>
+            <td>1</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+
+  <footer>CS-117 Application of ICT, Lab 14 student project</footer>
+
+</body>
+</html>

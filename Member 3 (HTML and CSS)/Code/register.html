@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register a student | Student Management System (SEECS)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation bar: the same on every page -->
+  <header class="topbar">
+    <a class="brand" href="dashboard.html">Student Management System (SEECS)</a>
+    <nav>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="register.html" class="active">Register</a>
+      <a href="records.html">Records</a>
+      <a href="search.html">Search</a>
+      <a href="index.html">Log out</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Register a student</h1>
+    <p class="subtitle">All fields are required. The ID is given by the database.</p>
+
+    <!-- Hidden by CSS until the form is submitted (see .message:target) -->
+    <p class="message" id="saved">The details passed validation. This page is a design, so nothing was stored.</p>
+
+    <form class="panel" action="#saved">
+      <div class="field">
+        <label for="fullname">Full name</label>
+        <input type="text" id="fullname" required minlength="3" maxlength="50"
+               pattern="[A-Za-z ]+" title="Use only letters and spaces">
+      </div>
+
+      <div class="field">
+        <label for="email">SEECS email</label>
+        <input type="email" id="email" required maxlength="100"
+               placeholder="username.degree26seecs@seecs.edu.pk"
+               pattern="[a-z0-9]+\.[a-z]+[0-9]{2}seecs@seecs\.edu\.pk"
+               title="Use your SEECS email in small letters, like username.bese26seecs@seecs.edu.pk">
+      </div>
+
+      <div class="field">
+        <label for="phone">Phone</label>
+        <input type="tel" id="phone" required placeholder="0300-1234567"
+               pattern="03[0-9]{2}-[0-9]{7}" title="Use the format 0300-1234567">
+      </div>
+
+      <div class="field">
+        <label for="section">Department and section</label>
+        <select id="section" required>
+          <option value="">Choose a section</option>
+          <optgroup label="Computer Science">
+            <option>CS A</option>
+            <option>CS B</option>
+            <option>CS C</option>
+            <option>CS D</option>
+            <option>CS E</option>
+          </optgroup>
+          <optgroup label="Software Engineering">
+            <option>SE A</option>
+            <option>SE B</option>
+          </optgroup>
+          <optgroup label="Data Science">
+            <option>DS A</option>
+          </optgroup>
+          <optgroup label="Artificial Intelligence">
+            <option>AI A</option>
+          </optgroup>
+          <optgroup label="Computer Engineering">
+            <option>CE A</option>
+          </optgroup>
+          <optgroup label="Electrical Engineering">
+            <option>EE A</option>
+            <option>EE B</option>
+            <option>EE C</option>
+            <option>EE D</option>
+          </optgroup>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="semester">Semester (1 to 8)</label>
+        <input type="number" id="semester" required min="1" max="8">
+      </div>
+
+      <div class="form-buttons">
+        <button type="submit">Register</button>
+        <button type="reset" class="light">Clear</button>
+      </div>
+    </form>
+  </main>
+
+  <footer>CS-117 Application of ICT, Lab 14 student project</footer>
+
+</body>
+</html>

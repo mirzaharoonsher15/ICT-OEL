@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | Student Management System (SEECS)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-page">
+
+  <main class="login-box">
+    <h1>Student Management System (SEECS)</h1>
+    <p class="subtitle">Log in to continue</p>
+
+    <!-- The inputs have no name attribute on purpose:
+         without a name, the browser does not put the password in the URL. -->
+    <form action="dashboard.html">
+      <label for="username">Username</label>
+      <input type="text" id="username" required minlength="4"
+             pattern=".*[^ ].*" title="The username cannot be only spaces"
+             autocomplete="username">
+
+      <label for="password">Password</label>
+      <input type="password" id="password" required minlength="8"
+             autocomplete="current-password">
+
+      <button type="submit">Log in</button>
+    </form>
+
+    <p class="hint">Username: at least 4 characters. Password: at least 8 characters.</p>
+  </main>
+
+</body>
+</html>
